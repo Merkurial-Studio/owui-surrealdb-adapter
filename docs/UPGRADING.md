@@ -65,4 +65,5 @@ so a broken anchor shows up at `docker build`, never at runtime.
 | 2026-09-08 | 0.11.3 | 0.4.x | Gemini hotpatches added |
 | 2026-10-14 | 0.12.1 | 0.5.0 | |
 | 2026-11-29 | 0.13.5 | 0.5.2 | Gemini: placeholder signature on OWUI's own hidden memory-recall call |
+| 2026-12-13 | 0.14.0 | 0.5.2 | vector interface unchanged; all patch anchors still match; 9 one-way migrations (teams, tasks, automations, hashed API keys); Gemini bugs not fixed upstream, hotpatches kept |
 | 2026-11-28 | 0.13.5 | 0.5.0 | vector interface unchanged; chat history moves to a new `chat_message` table (one-way) |
